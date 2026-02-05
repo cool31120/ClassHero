@@ -1,0 +1,10 @@
+.git/
+.idea/
+__pycache__/
+新增資料夾/
+README.md
+*.pyc
+venv/
+ENV/
+.env
+.env.*
